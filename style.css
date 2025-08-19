@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+body {
+  background-color: #a020f0; 
+  color: white;
+  text-align: center;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1a1aff;
+  padding: 10px 20px;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header input {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+main {
+  padding: 40px;
+}
+
+footer {
+  margin-top: 50px;
+  background: #1a1aff;
+  padding: 15px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #a020f0; /* Roxo */
+  color: white;
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1a1aff;
+  padding: 10px 20px;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header input {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+main {
+  padding: 40px;
+}
+
+main img {
+  width: 200px;
+  margin: 10px;
+}
+
+.produto {
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px auto;
+  width: 250px;
+  background: rgba(0,0,0,0.3);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+  gap: 10px;
+}
+
+input, textarea, button {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+button {
+  background: #00bfff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 50px;
+  background: #1a1aff;
+  padding: 15px;
+}
